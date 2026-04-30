@@ -1,0 +1,5 @@
+{
+  "name": "Quantization Atelier",
+  "description": "A professional management platform for large model low-bit quantization, featuring real-time monitoring, detailed analysis, and automated workflows.",
+  "requestFramePermissions": []
+}
